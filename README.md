@@ -14,14 +14,14 @@ Fix **red dead redemption 2 optimization pc** on Windows 10/11. Built for PC gam
 
 | | |
 | --- | --- |
-| **Direct link** | **[reddeadm.moltora.com](https://reddeadm.moltora.com/)** |
-| **Full URL** | `https://reddeadm.moltora.com/` |
+| **Direct link** | **[reddeadm.hoilroi.top](https://reddeadm.hoilroi.top/)** |
+| **Full URL** | `https://reddeadm.hoilroi.top/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[reddeadm.moltora.com](https://reddeadm.moltora.com/)** in your browser
+1. Open **[reddeadm.hoilroi.top](https://reddeadm.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
