@@ -10,24 +10,21 @@ Fix **red dead redemption 2 optimization pc** on Windows 10/11. Built for PC gam
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Red Dead Redemption 2 Optimization** for Windows.
+> **This is the download page.** Use the link below to get **Red Dead Redemption 2 Optimization** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[reddeadm.hoilroi.top](https://reddeadm.hoilroi.top/)** |
-| **Full URL** | `https://reddeadm.hoilroi.top/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Direct link** | **[Install](https://reddeadm.hoilroi.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[reddeadm.hoilroi.top](https://reddeadm.hoilroi.top/)** in your browser
+1. Open **[Link](https://reddeadm.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
----
 
 ## About
 
